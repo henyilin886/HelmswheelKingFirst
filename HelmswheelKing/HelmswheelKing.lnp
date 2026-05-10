@@ -42,6 +42,7 @@
 ".\helmswheelking\uart_device_impl.o"
 ".\helmswheelking\uart_bus.o"
 ".\helmswheelking\pid.o"
+".\helmswheelking\chassis.o"
 ".\helmswheelking\chassis_task.o"
 ".\helmswheelking\croutine.o"
 ".\helmswheelking\event_groups.o"

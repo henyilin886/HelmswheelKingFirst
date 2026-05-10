@@ -26,6 +26,8 @@
                 "d:\\Project\\HelmswheelKing\\BSP\\RemoteControl",
                 "d:\\Project\\HelmswheelKing\\HAL\\UART\\impl",
                 "d:\\Project\\HelmswheelKing\\HAL\\UART\\interface",
+                "d:\\Project\\HelmswheelKing\\User",
+                "d:\\Project\\HelmswheelKing\\User\\Alg\\PID",
                 "D:\\Keil5\\ARM\\ARMCLANG\\include",
                 "D:\\Keil5\\ARM\\ARMCLANG\\include\\arm_linux",
                 "D:\\Keil5\\ARM\\ARMCLANG\\include\\arm_linux_compat",

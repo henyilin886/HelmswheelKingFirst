@@ -1,10 +1,11 @@
-./helmswheelking/chassis_task.o: ..\Core\Src\chassis_task.cpp \
+./helmswheelking/chassis_task.o: ..\User\chassis_task.cpp \
   ..\Core\Inc\chassis_task.h \
   C:\Keil_v5\ARM\ARMCLANG\include\libcxx\stdint.h \
   C:\Keil_v5\ARM\ARMCLANG\include\libcxx\__config \
-  C:\Keil_v5\ARM\ARMCLANG\include\stdint.h ..\BSP\Motor\Dji\DjiMotor.hpp \
-  ..\BSP\Motor\MotorBase.hpp ..\BSP\Common\StateWatch\state_watch.hpp \
-  ..\Core\Inc\main.h ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal.h \
+  C:\Keil_v5\ARM\ARMCLANG\include\stdint.h ..\User\chassis.hpp \
+  ..\BSP\Motor\Dji\DjiMotor.hpp ..\BSP\Motor\MotorBase.hpp \
+  ..\BSP\Common\StateWatch\state_watch.hpp ..\Core\Inc\main.h \
+  ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal.h \
   ..\Core\Inc\stm32f4xx_hal_conf.h \
   ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_rcc.h \
   ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_def.h \
@@ -797,6 +798,5 @@
   ..\BSP\Motor\LK\Lk_motor.hpp ..\Alg\PID\pid.hpp \
   ..\Alg\ChassisCalculation\StringWheel.hpp \
   ..\Alg\ChassisCalculation\CalculationBase.hpp \
-  ..\BSP\RemoteControl\DT7.hpp ..\Core\Inc\usart.h \
-  ..\HAL\UART\interface\uart_bus.hpp \
-  ..\HAL\UART\interface\uart_device.hpp
+  ..\BSP\RemoteControl\DT7.hpp ..\HAL\UART\interface\uart_bus.hpp \
+  ..\HAL\UART\interface\uart_device.hpp ..\Core\Inc\usart.h

@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>USE_HAL_DRIVER,STM32F407xx</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../BSP/Motor/Dji;../HAL/CAN/impl;../HAL/CAN/interface;../BSP/Motor;../BSP/Common/FiniteStateMachine;../BSP/Common/StateWatch;../Alg/PID;../Alg/ChassisCalculation;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS;../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F;../HAL/CAN;../BSP/Motor/LK;../BSP/Chassis;../MDK-ARM;../BSP/RemoteControl;../HAL/UART/impl;../HAL/UART/interface</IncludePath>
+              <IncludePath>../Core/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include;../BSP/Motor/Dji;../HAL/CAN/impl;../HAL/CAN/interface;../BSP/Motor;../BSP/Common/FiniteStateMachine;../BSP/Common/StateWatch;../Alg/PID;../Alg/ChassisCalculation;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS;../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F;../HAL/CAN;../BSP/Motor/LK;../BSP/Chassis;../MDK-ARM;../BSP/RemoteControl;../HAL/UART/impl;../HAL/UART/interface;..\User;..\User\Alg\PID</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -895,9 +895,14 @@
           <GroupName>User</GroupName>
           <Files>
             <File>
+              <FileName>chassis.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>..\User\chassis.cpp</FilePath>
+            </File>
+            <File>
               <FileName>chassis_task.cpp</FileName>
               <FileType>8</FileType>
-              <FilePath>..\Core\Src\chassis_task.cpp</FilePath>
+              <FilePath>..\User\chassis_task.cpp</FilePath>
             </File>
           </Files>
         </Group>
